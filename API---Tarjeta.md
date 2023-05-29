@@ -10,9 +10,6 @@ Descripción corta de lo que se espera resuelva esta HU
 ## Referencias
 - Historias, documentación, etc. que dió origen o sirven de soporte para esta HU
 
-
-
--Plantilla HU de interfaces (Para crear servicios web)  
 ##Descripción Técnica
 **Nombre de la operación:**
 **Descripción:**
